@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Professional CV of Kevin Matoka Tiong’i — Registered Nurse, Principal, Nurse Educator and Founder & Main Engineer of CampusNexus.">
   <title>Kevin Matoka Tiong’i | Professional CV</title>
+<script>
+(function(){
+  try {
+    var saved = localStorage.getItem('kevin-portfolio-theme');
+    var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : (systemDark ? 'dark' : 'light'));
+  } catch (error) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -43,10 +52,36 @@
     .footer-note{border-top:1px solid var(--line);padding-top:14px;margin-top:28px;color:var(--muted);font-size:.82rem}
     @media(max-width:700px){.page{margin:0;padding:28px 22px}.header{margin:-28px -22px 26px;padding:30px 22px}h1{font-size:1.75rem}.two-col{grid-template-columns:1fr}.entry-head{display:block}.date{display:block;margin:2px 0 5px}.toolbar{margin:14px auto}}
     @media print{@page{size:A4;margin:14mm}body{background:#fff;font-size:10pt}.toolbar{display:none}.page{max-width:none;margin:0;padding:0;box-shadow:none}.header{margin:0 0 20px;padding:25px 28px;border-bottom-width:4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.section{margin:18px 0}.section h2{font-size:12pt}.entry{margin-bottom:11px}.entry li{font-size:9.3pt}.chip{background:#f5f0e8!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.entry,.edu-item{break-inside:avoid}}
-  </style>
+  
+    .toolbar-actions{display:flex;align-items:center;gap:10px}
+    .theme-toggle{border:1px solid #d5dce5;background:#fff;color:#172536;font-weight:700;padding:12px 16px;border-radius:30px;cursor:pointer;white-space:nowrap}
+    .theme-toggle:hover{border-color:var(--gold)}
+    html[data-theme="dark"]{color-scheme:dark}
+    html[data-theme="dark"] body{background:#07111d;color:#e7edf5}
+    html[data-theme="dark"] .toolbar a{color:#e7edf5}
+    html[data-theme="dark"] .page{background:#111f2d;color:#e7edf5;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+    html[data-theme="dark"] .section h2{color:#f1d78f}
+    html[data-theme="dark"] .entry h3,html[data-theme="dark"] .edu-item strong{color:#f1f5f9}
+    html[data-theme="dark"] .org{color:#e5c36d}
+    html[data-theme="dark"] .date,html[data-theme="dark"] .muted,html[data-theme="dark"] .footer-note{color:#aebed0}
+    html[data-theme="dark"] .entry p,html[data-theme="dark"] .entry li,html[data-theme="dark"] .edu-item span{color:#d6e0eb}
+    html[data-theme="dark"] .chip{background:#20344a;border-color:#354d66;color:#e4edf7}
+    html[data-theme="dark"] .theme-toggle{background:#15273a;border-color:#3b5067;color:#f4f7fb}
+    html[data-theme="dark"] .header{background:#07111d}
+    @media(max-width:700px){.toolbar-actions{gap:7px}.theme-toggle,.print-btn{padding:10px 12px;font-size:.78rem}}
+    @media print{
+      html[data-theme="dark"] body{background:#fff!important;color:#172536!important}
+      html[data-theme="dark"] .page{background:#fff!important;color:#172536!important;box-shadow:none!important}
+      html[data-theme="dark"] .section h2{color:#0D1B2A!important}
+      html[data-theme="dark"] .entry h3,html[data-theme="dark"] .edu-item strong{color:#0D1B2A!important}
+      html[data-theme="dark"] .org{color:#8a6b24!important}
+      html[data-theme="dark"] .date,html[data-theme="dark"] .entry p,html[data-theme="dark"] .entry li,html[data-theme="dark"] .edu-item span,html[data-theme="dark"] .footer-note{color:#172536!important}
+      html[data-theme="dark"] .chip{background:#f5f0e8!important;color:#172536!important}
+    }
+</style>
 </head>
 <body>
-  <div class="toolbar"><a href="index.html">← Back to portfolio</a><button class="print-btn" onclick="window.print()"><i>↓</i> Print / Save as PDF</button></div>
+  <div class="toolbar"><a href="index.html">← Back to portfolio</a><div class="toolbar-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-icon">☾</span><span>Dark mode</span></button><button class="print-btn" onclick="window.print()">↓ Print / Save as PDF</button></div></div>
   <main class="page">
     <header class="header">
       <div class="subtitle">Professional Curriculum Vitae</div>
@@ -90,5 +125,24 @@
     <section class="section"><h2>Selected Career Highlights</h2><ul><li>Led Phase One and Phase Two registration and accreditation processes for AGMTC with NCK and TVETA.</li><li>Coordinated and hosted an NCK Standards and Compliance Team inspection at the School of Nursing.</li><li>Served on the committee reviewing the Diploma in Community Health Nursing curriculum in line with NCK requirements.</li><li>Supported county-level nursing policy and quality improvement activities under the Office of the Nakuru County Chief Nursing Officer.</li><li>County Mental Health TOT Trainer and OSS Mentor & Trainer.</li><li>CV records 98% patient satisfaction scores in private practice and management of 15–20 patients per day at Equity Afya Meru Hospital.</li><li>Participated in community medical camps serving over 1,000 patients and KESNNUR welfare representation for over 500 student nurses.</li></ul></section>
     <div class="footer-note">This public CV is prepared from the Professional Credentials Portfolio supplied by Kevin Matoka Tiong’i. Referee names and private referee contact details are intentionally omitted. For supporting certificates and documentary verification, please contact Kevin directly.</div>
   </main>
+<script>
+(function(){
+  const toggle = document.getElementById('themeToggle');
+  if (!toggle) return;
+  function applyTheme(theme, persist) {
+    const selected = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', selected);
+    const dark = selected === 'dark';
+    toggle.innerHTML = dark ? '<span class="theme-icon">☀</span><span>Light mode</span>' : '<span class="theme-icon">☾</span><span>Dark mode</span>';
+    toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    toggle.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    if (persist) { try { localStorage.setItem('kevin-portfolio-theme', selected); } catch (error) {} }
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+  toggle.addEventListener('click', function(){
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
+  });
+})();
+</script>
 </body>
 </html>
