@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <title>Kevin Matoka Tiong'i | Nurse Leader, Educator & Health Technology Builder</title>
+<script>
+(function(){
+  try {
+    var saved = localStorage.getItem('kevin-portfolio-theme');
+    var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : (systemDark ? 'dark' : 'light'));
+  } catch (error) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
     <meta name="description" content="Kevin Matoka Tiong'i is a Kenyan nursing leader, educator and health technology builder, combining clinical practice, medical education and digital innovation." />
     
     <!-- Favicon -->
@@ -1336,7 +1345,42 @@
         .contact-float a:hover span,.contact-float a:focus-visible span {opacity:1}
         @media(max-width:767px){.direct-contact-grid{grid-template-columns:1fr;gap:10px}.direct-contact-card{padding:15px}}
         @media(max-width:560px){.contact-float{right:12px;bottom:78px;gap:8px}.contact-float a{width:46px;height:46px;font-size:19px}.contact-float a span{display:none}}
-    </style>
+    
+/* Persistent light / dark theme support */
+html { color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; }
+body, .section, .employment-card, .education-card, .project-card, .leadership-card, .number-card, .contact-form, .direct-contact-card, .highlight-item { transition: background-color .25s ease, color .25s ease, border-color .25s ease; }
+.theme-toggle {display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:22px;background:rgba(255,255,255,.06);color:#fff;font:600 .78rem "DM Sans",sans-serif;cursor:pointer;white-space:nowrap;transition:all .2s ease}
+.theme-toggle:hover,.theme-toggle:focus-visible {border-color:#C9A84C;color:#C9A84C;outline:none}
+.theme-toggle i {color:#C9A84C}
+@media(max-width:767px){.theme-toggle{width:100%;max-width:220px;padding:12px 18px;font-size:1rem;justify-content:center}.theme-toggle-item{width:100%;display:flex;justify-content:center}}
+html[data-theme="dark"] body {background:#0b1522;color:#e7edf5}
+html[data-theme="dark"] .section {background:#101d2b!important;color:#e7edf5}
+html[data-theme="dark"] .skills-section,html[data-theme="dark"] .achievements-section {background:#0D1B2A!important}
+html[data-theme="dark"] .section-title,html[data-theme="dark"] .about-text p,html[data-theme="dark"] .highlight-item,html[data-theme="dark"] .employment-title h3,html[data-theme="dark"] .education-card h3,html[data-theme="dark"] .project-card h3,html[data-theme="dark"] .leadership-card h3 {color:#edf2f7}
+html[data-theme="dark"] .about-text p {opacity:.9}
+html[data-theme="dark"] .employment-card,html[data-theme="dark"] .education-card,html[data-theme="dark"] .project-card,html[data-theme="dark"] .leadership-card,html[data-theme="dark"] .number-card,html[data-theme="dark"] .contact-form,html[data-theme="dark"] .direct-contact-card,html[data-theme="dark"] .highlight-item,html[data-theme="dark"] .course-item {background:#17283a!important;color:#e7edf5;border:1px solid rgba(255,255,255,.09);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+html[data-theme="dark"] .project-description,html[data-theme="dark"] .project-period,html[data-theme="dark"] .number-label,html[data-theme="dark"] .employment-points li,html[data-theme="dark"] .education-period,html[data-theme="dark"] .course-item p,html[data-theme="dark"] .direct-contact-copy span {color:#bdc9d7}
+html[data-theme="dark"] .employment-location {color:#aab8c8}
+html[data-theme="dark"] .project-tag {background:#263a50;color:#e1eaf4;border:1px solid rgba(255,255,255,.08)}
+html[data-theme="dark"] .education-school,html[data-theme="dark"] .employment-org,html[data-theme="dark"] .leadership-org {color:#e0bd68}
+html[data-theme="dark"] .leadership-period,html[data-theme="dark"] .education-badge,html[data-theme="dark"] .employment-date {background:#0D1B2A;color:#f8fafc}
+html[data-theme="dark"] .contact-info {background:#0D1B2A;color:#fff}
+html[data-theme="dark"] .contact-form .form-label {color:#e7edf5}
+html[data-theme="dark"] .form-input {background:#0f1d2b;color:#f1f5f9;border-color:rgba(255,255,255,.16)}
+html[data-theme="dark"] .form-input::placeholder {color:#91a2b5}
+html[data-theme="dark"] .availability-badge {color:#e7edf5;background:rgba(201,168,76,.12)}
+html[data-theme="dark"] .direct-contact-copy em {color:#f1f5f9}
+html[data-theme="dark"] .direct-contact-card {border-color:rgba(255,255,255,.10)}
+html[data-theme="dark"] .footer {background:#07111d}
+html[data-theme="dark"] .footer-bottom {color:#9aa9ba}
+html[data-theme="dark"] .navbar {background:#07111d;border-bottom-color:rgba(255,255,255,.12)}
+html[data-theme="dark"] .nav-menu {background:#07111d}
+html[data-theme="dark"] .nav-link {color:#e2e8f0}
+html[data-theme="dark"] .menu-toggle {color:#fff}
+@media(prefers-reduced-motion:reduce){body,.section,.employment-card,.education-card,.project-card,.leadership-card,.number-card,.contact-form,.direct-contact-card,.highlight-item{transition:none!important}}
+
+</style>
 </head>
 <body>
     <!-- Navigation -->
@@ -1358,7 +1402,12 @@
                 <li><a href="#credentials" class="nav-link">Credentials</a></li>
                 <li><a href="cv.html" class="nav-link">CV</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><button class="hire-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Hire Me</button></li>
+                <li class="theme-toggle-item">
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+    <i class="fas fa-moon" aria-hidden="true"></i><span>Dark mode</span>
+  </button>
+</li>
+<li><button class="hire-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Hire Me</button></li>
             </ul>
         </div>
     </nav>
@@ -2128,6 +2177,25 @@
             statusDiv.style.display = 'none';
         }, 5000);
     }
+</script>
+<script>
+(function(){
+  const toggle = document.getElementById('themeToggle');
+  if (!toggle) return;
+  function applyTheme(theme, persist) {
+    const selected = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', selected);
+    const dark = selected === 'dark';
+    toggle.innerHTML = dark ? '<i class="fas fa-sun" aria-hidden="true"></i><span>Light mode</span>' : '<i class="fas fa-moon" aria-hidden="true"></i><span>Dark mode</span>';
+    toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    toggle.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    if (persist) { try { localStorage.setItem('kevin-portfolio-theme', selected); } catch (error) {} }
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+  toggle.addEventListener('click', function(){
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
+  });
+})();
 </script>
 </body>
 </html>
