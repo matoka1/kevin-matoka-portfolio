@@ -1334,6 +1334,8 @@
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#achievements" class="nav-link">Achievements</a></li>
                 <li><a href="#leadership" class="nav-link">Leadership</a></li>
+                <li><a href="#credentials" class="nav-link">Credentials</a></li>
+                <li><a href="cv.html" class="nav-link">CV</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
                 <li><button class="hire-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Hire Me</button></li>
             </ul>
@@ -1357,6 +1359,7 @@
                 <div class="hero-buttons">
                     <button class="btn-primary" onclick="document.getElementById('experience').scrollIntoView({behavior: 'smooth'})">View My Experience</button>
                     <button class="btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact Me</button>
+                    <a class="btn-secondary" href="cv.html" style="display:block;text-decoration:none;">View / Download CV <i class="fas fa-file-arrow-down"></i></a>
                 </div>
                 
                 <div class="hero-stats">
@@ -1493,6 +1496,9 @@
                         <span class="skill-tag-item">Computer Applications</span>
                         <span class="skill-tag-item">Data Analysis</span>
                         <span class="skill-tag-item">Cybersecurity Essentials</span>
+                        <span class="skill-tag-item">Student Information Systems</span>
+                        <span class="skill-tag-item">Learning Management Systems</span>
+                        <span class="skill-tag-item">Digital Records Management</span>
                     </div>
                 </div>
                 <div class="skill-card">
@@ -1508,6 +1514,10 @@
                         <span class="skill-tag-item">Team Leadership</span>
                         <span class="skill-tag-item">Policy Implementation</span>
                         <span class="skill-tag-item">Quality Improvement</span>
+                        <span class="skill-tag-item">NCK & TVETA Regulatory Compliance</span>
+                        <span class="skill-tag-item">Registration & Accreditation</span>
+                        <span class="skill-tag-item">Credential Verification</span>
+                        <span class="skill-tag-item">Policy & SOP Development</span>
                         <span class="skill-tag-item">Mentorship</span>
                         <span class="skill-tag-item">Advocacy</span>
                     </div>
@@ -1810,21 +1820,49 @@
             </div>
         </div>
     </section>
-    <!-- Credentials Section -->
-    <section class="section credentials-section" style="background: #F5F0E8; padding-top: 0;">
-        <div class="container">
-            <div class="section-tag" style="text-align: center;">Credentials</div>
-            <h2 class="section-title gold-rule-center">Certifications</h2>
-            
-            <div class="credentials-flex">
-                <div class="credential-item"><i class="fas fa-heart-pulse"></i> BLS</div>
-                <div class="credential-item"><i class="fas fa-kit-medical"></i> ATLS</div>
-                <div class="credential-item"><i class="fas fa-heart-circle-check"></i> ACLS</div>
-                <div class="credential-item"><i class="fas fa-shield-halved"></i> CyberSec</div>
-                <div class="credential-item"><i class="fas fa-graduation-cap"></i> BSc</div>
+    <!-- Professional Registration & Certifications -->
+<section id="credentials" class="section credentials-section" style="background:#F5F0E8;">
+    <div class="container">
+        <div class="section-tag" style="text-align:center;">Professional Credentials</div>
+        <h2 class="section-title gold-rule-center">Registration, Licensure & Certifications</h2>
+        <div class="education-grid">
+            <div class="education-card">
+                <h3><i class="fas fa-id-card" style="color:#C9A84C;margin-right:8px;"></i>Professional Registration</h3>
+                <div class="education-school">Nursing Council of Kenya</div>
+                <p><strong>Cadre:</strong> Registered Nurse (BSc Nursing)</p>
+                <p><strong>Registration number:</strong> 14002</p>
+                <p><strong>Practice licence number:</strong> 604163</p>
+                <p><strong>Licence valid until:</strong> 31 October 2027</p>
+            </div>
+            <div class="education-card">
+                <h3><i class="fas fa-heart-pulse" style="color:#C9A84C;margin-right:8px;"></i>Clinical & Emergency Care</h3>
+                <ul class="employment-points">
+                    <li><i class="fas fa-circle"></i> Basic Life Support (BLS) — 2025</li>
+                    <li><i class="fas fa-circle"></i> Advanced Cardiac Life Support (ACLS) — 2025</li>
+                    <li><i class="fas fa-circle"></i> Advanced Trauma Life Support (ATLS) — November 2025</li>
+                    <li><i class="fas fa-circle"></i> Obstetric Safe Surgery (OSS) Certificate & Mentorship — 2025</li>
+                </ul>
+            </div>
+            <div class="education-card">
+                <h3><i class="fas fa-award" style="color:#C9A84C;margin-right:8px;"></i>Specialist Training</h3>
+                <ul class="employment-points">
+                    <li><i class="fas fa-circle"></i> County Mental Health Trainer Certificate (TOT) — 2025</li>
+                    <li><i class="fas fa-circle"></i> AO Alliance Orthopedic & Fracture Management Certificate — 2025</li>
+                    <li><i class="fas fa-circle"></i> AO Alliance Seminar: Fracture Management Basics — October 2025</li>
+                    <li><i class="fas fa-circle"></i> Training of Trainers course with Aga Khan University</li>
+                </ul>
+            </div>
+            <div class="education-card">
+                <h3><i class="fas fa-laptop-code" style="color:#C9A84C;margin-right:8px;"></i>Digital & ICT Training</h3>
+                <ul class="employment-points">
+                    <li><i class="fas fa-circle"></i> Cisco Networking Academy — Cybersecurity Essentials</li>
+                    <li><i class="fas fa-circle"></i> Computer Applications — Distinction</li>
+                </ul>
             </div>
         </div>
-    </section>
+        <p style="text-align:center;margin-top:24px;color:#4a5568;font-size:.9rem;">For additional credential documentation, contact me directly.</p>
+    </div>
+</section>
 
   <!-- Contact Section with Supabase -->
 <section id="contact" class="section contact-section">
@@ -1856,7 +1894,7 @@
                 </div>
                 <div class="availability-badge">
                     <i class="fas fa-circle"></i>
-                    <span>Available for consulting, collaborations, and speaking engagements</span>
+                    <span>Available for professional, academic, clinical education and technology collaborations</span>
                 </div>
             </div>
             <div class="contact-form">
